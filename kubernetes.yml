@@ -1,0 +1,5 @@
+#create 3 Ec2 instances on aws (done using Terraform)
+#configure 1 of those EC2 Instances as master (Can be done using Ansible)
+#configure 2 other Ec2 instancs as worker (Can be done using Ansible)
+
+
